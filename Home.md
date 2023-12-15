@@ -30,13 +30,13 @@ Different RMP platforms use corresponding SDK to help users get started quickly.
 
 ## Getting Started
 
-- Hardware Connection
-- SDK File Description
-- Initialization
+- [Hardware Connection](./HardWare_Connection.md)
+- [SDK File Description](./SDK_File_Description.md)
+- [Initialization](./Initialization.md)
 
-  - C/C++ Library
-  - ROS
-  - ROS2
+  - [C/C++ Library](./Cplusplus_Library.md)
+  - [ROS](./ROS.md)
+  - [ROS2](./ROS2.md)
 
 ## Communication
 
