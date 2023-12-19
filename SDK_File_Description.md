@@ -1,7 +1,10 @@
 .
 ├── Firmware: Used to store the RMP upgrade firmware
+
 ├── LibAPI: C/C++ dynamic link library interface
+
 │   ├── exec: Used for quick execution of related checks, upgrades, tests, etc.
+
 │   ├── include: Interface header files, used for dynamic libraries, ROS, ROS2 references
 │   ├── lib: Dynamic library files under different architectures, also used for ROS, ROS2 link references
 ├── ROS: Source files, provide ROS driver nodes and test nodes after compilation
