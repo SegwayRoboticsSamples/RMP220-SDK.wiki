@@ -30,7 +30,7 @@ Different RMP platforms use corresponding SDK to help users get started quickly.
 
 ## Getting Started
 
-- [Hardware Connection](./HardWare_Connection.md)
+- [Hardware Connection](./HardWare_Connection)
 - [SDK File Description](./SDK_File_Description.md)
 - [Initialization](./Initialization.md)
 
