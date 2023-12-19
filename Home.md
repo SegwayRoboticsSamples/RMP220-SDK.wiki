@@ -31,15 +31,15 @@ Different RMP platforms use corresponding SDK to help users get started quickly.
 ## Getting Started
 
 - [Hardware Connection](./HardWare_Connection)
-- [SDK File Description](./SDK_File_Description.md)
-- [Initialization](./Initialization.md)
+- [SDK File Description](./SDK_File_Description)
+- [Initialization](./Initialization)
 
-  - [C/C++ Library](./Cplusplus_Library.md)
-  - [ROS](./ROS.md)
-  - [ROS2](./ROS2.md)
-- [Upgrade Firmware](./Upgrade_firmware.md)
+  - [C/C++ Library](./Cplusplus_Library)
+  - [ROS](./ROS)
+  - [ROS2](./ROS2)
+- [Upgrade Firmware](./Upgrade_firmware)
 
 ## Communication
 
-- [FAQ](./FAQ.md) is a good place to see whether your question has already been asked.
+- [FAQ](./FAQ) is a good place to see whether your question has already been asked.
 - We would love to hear from you! If you have any questions or suggestions, please feel free to contact us.
