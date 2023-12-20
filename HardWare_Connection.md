@@ -1,4 +1,3 @@
-# Hardware Connection
 No matter which RMP product you are using, there are currently two default hardware communication methods: one is serial communication, and the other is CAN communication. Please note that these two communication methods cannot be used simultaneously.
 
 

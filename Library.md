@@ -1,4 +1,3 @@
-# C/C++ Library
 This document provides detailed instructions and usage guidelines for the dynamic link library (DLL) APIs, essentially serving as a comprehensive commentary on the header files. We hope this will be of help to you. The header files can be found in the `/LibAPI/include` directory of any RMP SDK:
 
 - For the RMP220 header files, visit [here](https://github.com/SegwayRoboticsSamples/RMP220-SDK/tree/release/LibAPI/include)

@@ -1,11 +1,11 @@
 # [Home](./Home)
 
-* [Requirements](./Home)
+* Requirements
   * Hardware Computation Units
   * System Environment
   * RMP Platforms
   * RMP SDKs
-* [Getting Started](./Home)
+* Getting Started
   * [Hardware Connection](./HardWare_Connection)
   * [SDK File Description](./SDK_File_Description)
   * [Initialization](./Initialization)
@@ -13,4 +13,4 @@
     * [ROS](./ROS)
     * [ROS2](./ROS2)
   * [Upgrade Firmware](./Upgrade_firmware)
-* [Communication](./Home)
+* Communication

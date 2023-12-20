@@ -1,4 +1,3 @@
-# Initialization
 SegwayRobotics officially provides three ways to drive the RMP platform, and users can choose which method to use based on their own needs:
 
 - [C/C++ Library](./Library): This is an official dynamic link library and API header file for different architectures provided by officials for development by calling.

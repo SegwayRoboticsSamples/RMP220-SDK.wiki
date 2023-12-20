@@ -1,5 +1,3 @@
-# Upgrade Firmware
-
 The RMP product supports firmware upgrades for multiple internal control units, including but not limited to the central board and motor board. There are currently two supported upgrade methods:
 
 1. Firmware upgrade through the executable program provided officially.
