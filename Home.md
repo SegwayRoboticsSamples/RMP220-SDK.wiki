@@ -18,6 +18,7 @@ The SDK is designed to work under x86_64 and ARM architectures, running on Linux
 The SDK can be utilized with a variety of Segway Robotics' products, such as [rmp220](https://robotics.segway.com/rmp/), [rmp401plus](https://robotics.segway.com/rmp/), rmp401pro, and others. For detailed product information, please refer to [Segway Robotics](https://robotics.segway.com).
 
 We are also pleased to introduce [Nova Carter](https://robotics.segway.com/nova-carter/). Nova Carter is a product jointly created with NVIDIA, based on the Segway Robotics RMP220 chassis. It utilizes NVIDIA's Orin edge computing hardware. It can be used in AMR scenarios and, when combined with NVIDIA's Isaac software, can help users accelerate development and verification.
+
 Currently, we are in the process of product iteration and new product development. We hope that you can find products that meet your needs. If you have better ideas or requirements, please feel free to contact us at [marketing@robotics.segway.com](mailto:marketing@robotics.segway.com).
 
 ### RMP SDKs
