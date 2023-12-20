@@ -6,7 +6,7 @@ The RMP product supports firmware upgrades for multiple internal control units, 
 2. Users can also upgrade the firmware by integrating upgrade interfaces in their programs.
 
 ## Exec Upgrade
-Users can find the executable files under the `exec` directory and the product firmware under the `Firmware` directory in the [SDK file structure introduction](./SDK_File_Description.md).
+Users can find the executable files under the `exec` directory and the product firmware under the `Firmware` directory in the [SDK file structure introduction](./SDK_File_Description).
 
 You can view the specific function description introduction by executing the `help` parameter of the file.
 

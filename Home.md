@@ -34,7 +34,7 @@ Different RMP platforms use corresponding SDK to help users get started quickly.
 - [SDK File Description](./SDK_File_Description)
 - [Initialization](./Initialization)
 
-  - [C/C++ Library](./Cplusplus_Library)
+  - [C/C++ Library](./Library)
   - [ROS](./ROS)
   - [ROS2](./ROS2)
 - [Upgrade Firmware](./Upgrade_firmware)

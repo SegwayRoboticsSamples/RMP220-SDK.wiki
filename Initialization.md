@@ -1,7 +1,7 @@
 # Initialization
 SegwayRobotics officially provides three ways to drive the RMP platform, and users can choose which method to use based on their own needs:
 
-- [C/C++ Library](./Cplusplus_Library): This is an official dynamic link library and API header file for different architectures provided by officials for development by calling.
+- [C/C++ Library](./Library): This is an official dynamic link library and API header file for different architectures provided by officials for development by calling.
   
 - [ROS](./ROS): These are files provided by officials for publishing node messages, service subscriptions, etc. Users can get started quickly through the test node.
   
